@@ -1,4 +1,18 @@
-#root {
+*{
+  margin: 0px;
+  padding: 0px;
+}
+
+.landing{
+    height: 100vh;
+    width: 100vw;
+    background-color: gold;
+    background-image: url('https://championsridedays.com.au/wp-content/uploads/2017/03/concert-smoke-crowd-people-concert-music-youth-club-photos-crowd-cheering-the-mood-the-smoke-tools-136417-2560x1440.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* #root {
   max-width: 1280px;
   margin: 0 auto;
   padding: 2rem;
@@ -39,4 +53,4 @@
 
 .read-the-docs {
   color: #888;
-}
+} */
